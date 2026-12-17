@@ -1,4 +1,4 @@
-**Embedded Systems Final Project** [BAHASA](https://github.com/rizki-ap/embedded/blob/main/readme.md)
+**Embedded Systems Final Project** --- [BAHASA](https://github.com/rizki-ap/embedded/blob/main/readme.md)
 
 Each group creates its own GitHub repository.
 Please copy the contents and folder structure of this repository for your project's GitHub.
