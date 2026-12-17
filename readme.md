@@ -4,7 +4,7 @@
 
 isi tabel mengenai proyek anda di :
 https://docs.google.com/spreadsheets/d/1CiXinDXlgoxVvH8aAbYQa0G7unP9HRdAl13ct_JSXEo/edit?usp=sharing
-
+Panduan Proyek : github.com/rizki-ap/embedded/blob/main/guideline.md
 -----------------
 
 Judul : **Farm-bot : sistem pengairan otomatis dengan Machine Learning dan IoT**
