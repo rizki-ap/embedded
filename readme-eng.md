@@ -6,7 +6,7 @@ Please copy the contents and folder structure of this repository for your projec
 Fill in the table about your project here:
 [Google-Drive](https://docs.google.com/spreadsheets/d/1CiXinDXlgoxVvH8aAbYQa0G7unP9HRdAl13ct_JSXEo/edit?usp=sharing)
 
-Project Guideline: [guideline.md](https://github.com/rizki-ap/embedded/blob/main/guideline.md)
+Project Guideline: [guideline](https://github.com/rizki-ap/embedded/blob/main/guideline-eng.md)
 
 ---
 Title: **Farm-bot: an automatic irrigation system with Machine Learning and IoT**
