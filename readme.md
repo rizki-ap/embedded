@@ -2,8 +2,10 @@
 
 (Silahkan tiru isi dan struktur folder ini untuk proyek anda)
 
+isi tabel mengenai proyek anda di :
+https://docs.google.com/spreadsheets/d/1CiXinDXlgoxVvH8aAbYQa0G7unP9HRdAl13ct_JSXEo/edit?usp=sharing
+
 -----------------
-isi tabel mengenai proyek anda di 
 
 Judul : **Farm-bot : sistem pengairan otomatis dengan Machine Learning dan IoT**
 Nama Kelompok :
