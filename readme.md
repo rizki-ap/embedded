@@ -14,8 +14,9 @@ Anggota :
 - Ipin (1357924680)
 - Mail (1122334455)
 
-Link Video/Youtube : https://youtube.com/farmbot/
-Link wokwi : wokwi.com/
+Link terkait :
+- Link Video/Youtube : https://youtube.com/farmbot/
+- Link wokwi : wokwi.com/
 
 Isi Folder :
 - \code : berisi kode-kode program utama dan library yang dibutuhkan
