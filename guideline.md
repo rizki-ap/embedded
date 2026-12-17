@@ -70,8 +70,8 @@ Fitur berikut **tidak wajib**. Fitur ini hanya mendapat bonus jika terintegrasi 
 
 | Fitur | Syarat untuk mendapat bonus | Bonus |
 |---|---|---|
-| **AI di perangkat** | Model (mis. dari Edge Impulse) berjalan di papan sebagai *task* tersendiri; waktu inferensi diukur dan dilaporkan | hingga +5 |
-| **Kemampuan IoT** | Komunikasi jaringan (Wi-Fi, BLE, MQTT, HTTP, dll.) berjalan di *task* tersendiri dan **tidak memblokir** *task* dengan batasan waktu; tunjukkan buktinya | hingga +5 |
+| **AI di perangkat** | Model (mis. dari Edge Impulse) berjalan di papan sebagai *task* tersendiri; waktu inferensi diukur dan dilaporkan | hingga +10 |
+| **Kemampuan IoT** | Komunikasi jaringan (Wi-Fi, BLE, MQTT, HTTP, dll.) berjalan di *task* tersendiri dan **tidak memblokir** *task* dengan batasan waktu; tunjukkan buktinya | hingga +10 |
 
 Fokus utama tetap pada sistem tertanam dan RTOS. Fitur tambahan yang rapi tetapi membuat *task* utama melewatkan *deadline* justru mengurangi nilai.
 
