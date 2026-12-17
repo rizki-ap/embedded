@@ -1,4 +1,4 @@
-**Proyek Besar Sistem Embedded** [{ENGLISH}]](https://github.com/rizki-ap/embedded/blob/main/readme-eng.md)
+**Proyek Besar Sistem Embedded** [ENGLISH](https://github.com/rizki-ap/embedded/blob/main/readme-eng.md)
 
 Tiap kelompok buat Github sendiri.
 Silahkan tiru isi dan struktur folder ini untuk github-proyek anda.
