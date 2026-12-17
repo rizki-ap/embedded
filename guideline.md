@@ -1,7 +1,7 @@
 # Panduan Proyek Akhir Sistem Tertanam
 
 **Mata kuliah Sistem Tertanam · S1 Teknik Elektro · Telkom University**
-*Tenggat akhir: Senin, 11 Januari 2027, pukul 08.30 WIB*
+*Tenggat akhir: Senin, 11 Januari 2027, pukul 08.30 WIB* [readme](https://github.com/rizki-ap/embedded/blob/main/readme.md)
 
 ## 1. Tujuan
 
