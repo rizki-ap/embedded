@@ -3,9 +3,10 @@
 (Silahkan tiru isi dan struktur folder ini untuk proyek anda)
 
 isi tabel mengenai proyek anda di :
-https://docs.google.com/spreadsheets/d/1CiXinDXlgoxVvH8aAbYQa0G7unP9HRdAl13ct_JSXEo/edit?usp=sharing
+[Google-Drive](https://docs.google.com/spreadsheets/d/1CiXinDXlgoxVvH8aAbYQa0G7unP9HRdAl13ct_JSXEo/edit?usp=sharing)
 
-Panduan Proyek : github.com/rizki-ap/embedded/blob/main/guideline.md
+Panduan Proyek : [guideline.md](https://github.com/rizki-ap/embedded/blob/main/guideline.md)
+
 ---
 Judul : **Farm-bot : sistem pengairan otomatis dengan Machine Learning dan IoT**
 Nama Kelompok :
