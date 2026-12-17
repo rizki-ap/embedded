@@ -1,6 +1,7 @@
-***Proyek Besar Sistem Embedded***
+**Proyek Besar Sistem Embedded**
 
 (Silahkan tiru isi dan struktur folder ini untuk proyek anda)
+
 -----------------
 isi tabel mengenai proyek anda di 
 
@@ -11,3 +12,11 @@ Anggota :
 - Ipin (1357924680)
 - Mail (1122334455)
 
+Link Video/Youtube : https://youtube.com/farmbot/
+Link wokwi : wokwi.com/
+
+Isi Folder :
+- \code : berisi kode-kode program utama dan library yang dibutuhkan
+- \doc  : berisi Laporan *.docx dan slide presentasi
+- \datasheet : berisi file-file datasheet board, sensor dan aktuator yang dipakai
+  
