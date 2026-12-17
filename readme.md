@@ -11,6 +11,7 @@ Panduan Proyek : [guideline.md](https://github.com/rizki-ap/embedded/blob/main/g
 Judul : **Farm-bot : sistem pengairan otomatis dengan Machine Learning dan IoT**
 
 Nama Kelompok : Petani-Silikon
+
 Anggota :
 - Upin (1234567890)
 - Ipin (1357924680)
