@@ -1,6 +1,7 @@
 **Proyek Besar Sistem Embedded**
 
-(Silahkan tiru isi dan struktur folder ini untuk proyek anda)
+Tiap kelompok buat Github sendiri.
+Silahkan tiru isi dan struktur folder ini untuk github-proyek anda.
 
 isi tabel mengenai proyek anda di :
 [Google-Drive](https://docs.google.com/spreadsheets/d/1CiXinDXlgoxVvH8aAbYQa0G7unP9HRdAl13ct_JSXEo/edit?usp=sharing)
