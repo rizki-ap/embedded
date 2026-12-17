@@ -1,18 +1,13 @@
-File for Embedded system course
+***Proyek Besar Sistem Embedded***
 
-Attiny85 8x 7Segment timer
-https://wokwi.com/projects/301304715310793225
+(Silahkan tiru isi dan struktur folder ini untuk proyek anda)
+-----------------
+isi tabel mengenai proyek anda di 
 
-Edes Led-Matrix 8x8 project
-https://wokwi.com/projects/466782844080727041
-
-Edes Led-Matrix 16x8 project
-https://wokwi.com/projects/466985272163707905
-
-ARM education : Intro to SoC
-https://github.com/arm-education/Introduction-to-SoC-Design-Education-Kit
-
-book :
-https://github.com/arm-education/Fundamentals-of-System-on-Chip-Design-on-Arm-Cortex-M-Microcontrollers
-
+Judul : **Farm-bot : sistem pengairan otomatis dengan Machine Learning dan IoT**
+Nama Kelompok :
+Anggota :
+- Upin (1234567890)
+- Ipin (1357924680)
+- Mail (1122334455)
 
